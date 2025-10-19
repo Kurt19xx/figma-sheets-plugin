@@ -1,0 +1,8 @@
+{
+  "name": "Google Sheets Data Import",
+  "id": "figma-google-sheets-import",
+  "api": "1.0.0",
+  "main": "dist/code.js",
+  "ui": "dist/ui.html",
+  "editorType": ["figma"]
+}

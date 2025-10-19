@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Google Sheets Import</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Google Sheets Data Import</h2>
+
+    <div class="input-group">
+      <label for="sheet-url">URL Google Sheet:</label>
+      <input
+        type="text"
+        id="sheet-url"
+        placeholder="https://docs.google.com/spreadsheets/d/..."
+        class="input-field"
+      >
+    </div>
+
+    <div class="button-group">
+      <button id="import-btn" class="primary-btn">Import</button>
+      <button id="cancel-btn" class="secondary-btn">Annulla</button>
+    </div>
+
+    <div id="status" class="status hidden"></div>
+    <div id="progress" class="progress hidden">
+      <div class="progress-bar"></div>
+    </div>
+  </div>
+
+  <script src="ui.js"></script>
+</body>
+</html>
